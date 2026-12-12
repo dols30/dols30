@@ -20,6 +20,7 @@ Previously, I interned as a Database Developer at **Optimal Answers LLC**, worki
 
 | Project | What I built |
 | :--- | :--- |
+| [DeepTrace](https://github.com/MSITS-AI-Innovation-Hub/SiliconPeaks) | Built the investigator workspace, case assistant and reporting tools for the Mississippi Department of Public Safety’s deepfake screening prototype and deployed it on AWS. |
 | [Monsoon](https://github.com/dols30/monsoon-rainfall-app) | Next-day rainfall forecasting for 11 Nepal weather stations, with an XGBoost pipeline and an interactive Streamlit app. |
 | [Due ML](https://github.com/dols30/Due-ML-Subscription-Tracker) | A SwiftUI subscription and free-trial tracker with on-device DistilBERT extraction through Core ML, local reminders, and spending summaries. |
 | [WebtiCode](https://github.com/dols30/WebtiCode) | A web development learning platform with courses and learner dashboards, built with Next.js and TypeScript. [Visit](https://webticode.vercel.app). |
@@ -28,6 +29,9 @@ Previously, I interned as a Database Developer at **Optimal Answers LLC**, worki
 | [R.Paper-Parser](https://github.com/dols30/ResearchPaper-Parser) | A .NET MAUI application for extracting, summarizing, and analyzing PDF and DOCX research papers with Gemini. |
 
 ## Research
+
+**[UR2PhD](https://cra.org/ur2phd/) · Privacy in smart grids**<br>
+With Dr. Ahmed Sherif, I study whether model updates in federated learning can reveal a household’s electricity use. I’m reviewing how differential privacy and homomorphic encryption can protect that data when forecasting demand.
 
 **[When 99% Is Not Enough](https://dols30.vercel.app/assets/Phishing_URL_Detection_Paper.pdf)**<br>
 A preprint auditing phishing URL detectors across **349,622 URLs**. Within-source F1 reached 0.998, but fell to approximately 0.137 in one cross-source evaluation. [Data & replication](https://doi.org/10.5281/zenodo.22165097).
